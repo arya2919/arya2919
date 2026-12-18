@@ -71,7 +71,7 @@ Building reliable backend systems with Java 21, Spring Boot, PostgreSQL, Redis, 
 ## Competitive Programming & Achievements
 
 - **LeetCode:** Contest Rating `1591` · `200+` problems solved *(profile-reported snapshot)*
-- **CodeChef:** Contest Rating `1520` · Division 3 *(profile-reported snapshot)*
+- **CodeChef:** Contest Rating `1520` · Division 3 
 - **Hackathon:** First Prize — HackNation Hackathon, Nirman Techfest
 - **Certifications:** Postman API Fundamentals Student Expert · Java Backend Development
 
